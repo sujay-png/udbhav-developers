@@ -262,7 +262,7 @@ const blogSchema = {
       <!-- Left: Article Content -->
       <div class="w-full overflow-hidden">
         <div
-          class="prose-content max-w-none text-lg font-light leading-relaxed text-[#554946]"
+          class="prose-content max-w-none text-lg font-light leading-relaxed text-black"
           set:html={contentHtml}
         />
 
@@ -647,16 +647,17 @@ const blogSchema = {
   .prose-content .collapse:not(.show) {
     display: none;
     padding: 1.5rem 0;
-    color: #554946;
+    color: #000000;
   }
   
   /* Prose Global Typography & Spacing */
+  .prose-content { color: #000000; }
   .prose-content a { color: #B02317; transition: color 0.2s; }
   .prose-content a:hover { color: #8e1c12; }
-  .prose-content h2 { margin-top: 3.5rem; margin-bottom: 1.5rem; font-family: var(--font-serif, serif); font-size: 1.875rem; font-weight: 500; color: #121417; }
-  .prose-content h3 { margin-top: 2.5rem; margin-bottom: 1rem; font-family: var(--font-serif, serif); font-size: 1.5rem; font-weight: 500; color: #121417; }
-  .prose-content h4, .prose-content h5, .prose-content h6 { margin-top: 2rem; margin-bottom: 1rem; font-weight: 600; color: #121417; }
-  .prose-content p { margin-top: 1.5rem; }
+  .prose-content h2 { margin-top: 3.5rem; margin-bottom: 1.5rem; font-family: var(--font-serif, serif); font-size: 1.875rem; font-weight: 500; color: #000000; }
+  .prose-content h3 { margin-top: 2.5rem; margin-bottom: 1rem; font-family: var(--font-serif, serif); font-size: 1.5rem; font-weight: 500; color: #000000; }
+  .prose-content h4, .prose-content h5, .prose-content h6 { margin-top: 2rem; margin-bottom: 1rem; font-weight: 600; color: #000000; }
+  .prose-content p { margin-top: 1.5rem; color: #000000; }
   .prose-content ul { margin-top: 1.5rem; margin-bottom: 1.5rem; list-style: none; padding-left: 0; }
   .prose-content ul li { position: relative; padding-left: 1.5rem; margin-bottom: 0.5rem; }
   .prose-content ul li::before { content: ''; position: absolute; left: 0; top: 0.6rem; height: 0.375rem; width: 0.375rem; border-radius: 50%; background-color: #B02317; }
@@ -666,11 +667,11 @@ const blogSchema = {
   /* Media/Images/Iframes/Tables */
   .prose-content img { margin: 2.5rem auto; border-radius: 1.5rem; box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); border: 1px solid #f3f4f6; max-width: 100%; height: auto; }
   .prose-content figure { margin: 2.5rem 0; }
-  .prose-content figcaption { text-align: center; font-size: 0.875rem; color: #88726F; margin-top: 0.75rem; font-style: italic; }
+  .prose-content figcaption { text-align: center; font-size: 0.875rem; color: #000000; margin-top: 0.75rem; font-style: italic; }
   .prose-content iframe { border-radius: 1.5rem; width: 100%; aspect-ratio: 16/9; margin: 2rem 0; }
   .prose-content table { width: 100%; margin: 2.5rem 0; border-collapse: collapse; text-align: left; }
-  .prose-content th, .prose-content td { padding: 1rem; border-bottom: 1px solid #E5E7EB; }
-  .prose-content th { font-weight: 600; color: #121417; background-color: #FDF9F7; }
+  .prose-content th, .prose-content td { padding: 1rem; border-bottom: 1px solid #E5E7EB; color: #000000; }
+  .prose-content th { font-weight: 600; color: #000000; background-color: #FDF9F7; }
 
   /* Gallery / Elementor Gallery - 4 Column Grid */
   .prose-content .wp-block-gallery,
@@ -769,7 +770,7 @@ const blogSchema = {
   .prose-content .wp-block-quote p {
     font-size: 1rem;
     line-height: 1.6;
-    color: #121417;
+    color: #000000;
     font-style: normal;
     margin: 0;
   }
@@ -845,7 +846,7 @@ const blogSchema = {
   .prose-content .elementskit-commentor-content p {
     font-size: 1.125rem;
     line-height: 1.75;
-    color: #374151;
+    color: #000000;
     margin: 0;
   }
   .prose-content .elementskit-profile-info {
@@ -863,7 +864,7 @@ const blogSchema = {
   }
   .prose-content .elementskit-author-des {
     font-size: 0.875rem;
-    color: #6b7280;
+    color: #000000;
   }
   .prose-content .elementskit-stars {
     display: flex;
